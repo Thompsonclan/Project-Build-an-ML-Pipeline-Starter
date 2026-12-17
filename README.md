@@ -183,4 +183,5 @@ Please, make sure all steps are using **the same** python version and that you h
 ## Links to Project
 
 [Weights and Biases](https://forge.coreweave.com/wandb/bethompson1997-western-governors-university/nyc_airbnb?nw=nwuserbethompson1997)
+
 [Github Repository](https://github.com/Thompsonclan/Project-Build-an-ML-Pipeline-Starter.git)
